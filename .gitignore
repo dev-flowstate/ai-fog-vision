@@ -25,3 +25,7 @@ testdata/
 # Local tooling
 .claude/
 
+
+# Ad production scratch (frames, recordings)
+marketing/work/
+
