@@ -1,0 +1,19 @@
+# NVIDIA GPU inference worker (ROLE=inference). The Oracle API server forwards frames here.
+# Requires the NVIDIA driver and the NVIDIA Container Toolkit on the host.
+# Usage: copy .env.example to .env, then: docker compose up -d --build
+services:
+  inference:
+    build:
+      context: ../../backend
+      dockerfile: Dockerfile.gpu
+    restart: unless-stopped
+    env_file: .env
+    ports:
+      - "8001:8000"   # expose only to the API server (firewall / private network / TLS proxy)
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]

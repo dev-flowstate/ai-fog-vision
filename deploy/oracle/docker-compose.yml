@@ -1,0 +1,37 @@
+# Oracle Cloud (Always Free Ampere A1, ARM64) or any Linux VM: API + automatic HTTPS.
+# Usage: copy .env.example to .env, set DOMAIN and secrets, then: docker compose up -d --build
+services:
+  backend:
+    build: ../../backend
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      ROLE: ${ROLE:-full}
+      STORAGE_DIR: /app/storage
+    volumes:
+      - storage:/app/storage
+    expose:
+      - "8000"
+    deploy:
+      resources:
+        limits:
+          memory: 6g
+
+  caddy:
+    image: caddy:2
+    restart: unless-stopped
+    depends_on: [backend]
+    ports:
+      - "80:80"
+      - "443:443"
+    environment:
+      DOMAIN: ${DOMAIN}
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+
+volumes:
+  storage:
+  caddy_data:
+  caddy_config:

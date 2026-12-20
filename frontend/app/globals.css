@@ -1,0 +1,123 @@
+@import "tailwindcss";
+
+/* AI Fog Vision — light brutalist instrument panel.
+   Paper background, ink hairlines, mono labels, electric blue + lime accents.
+   Functional colours are reserved for status (fog severity, lane confidence). */
+:root {
+  --paper: #f3f3ef;
+  --panel: #ffffff;
+  --ink: #0b0b0b;
+  --ink-2: #2b2d31;
+  --muted: #5d6370;
+  --hair: #d8d8d0;
+  --blue: #2340ff;
+  --blue-ink: #1a30d6;
+  --lime: #d8ff3c;
+  --ok: #138a36;
+  --cyan: #0b8ca6;
+  --warn: #c99500;
+  --orange: #e2580c;
+  --danger: #d62828;
+  --viewport: #070707;
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-panel: var(--panel);
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-muted: var(--muted);
+  --color-hair: var(--hair);
+  --color-blue: var(--blue);
+  --color-blue-ink: var(--blue-ink);
+  --color-lime: var(--lime);
+  --color-ok: var(--ok);
+  --color-cyan: var(--cyan);
+  --color-warn: var(--warn);
+  --color-orange: var(--orange);
+  --color-danger: var(--danger);
+  --color-viewport: var(--viewport);
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, "SFMono-Regular", monospace;
+}
+
+html {
+  background: var(--paper);
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Faint engineering grid behind the app */
+.bg-grid {
+  background-image:
+    linear-gradient(to right, rgb(11 11 11 / 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(11 11 11 / 0.045) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+.label {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Hard offset shadow used on interactive surfaces */
+.brut-shadow {
+  box-shadow: 3px 3px 0 0 var(--ink);
+}
+
+.brut-press {
+  transition: transform 120ms ease, box-shadow 120ms ease;
+}
+.brut-press:hover:not(:disabled) {
+  transform: translate(-1px, -1px);
+  box-shadow: 4px 4px 0 0 var(--ink);
+}
+.brut-press:active:not(:disabled) {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0 0 var(--ink);
+}
+
+/* Diagonal hazard stripes (decorative) */
+.stripes {
+  background-image: repeating-linear-gradient(-45deg, var(--ink) 0 6px, transparent 6px 12px);
+}
+
+:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 2px;
+}
+
+input[type="range"] {
+  accent-color: var(--blue);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body,
+  html {
+    background: white;
+  }
+}

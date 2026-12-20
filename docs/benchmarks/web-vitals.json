@@ -1,0 +1,105 @@
+{
+  "measured_at": "2026-12-20T14:37:28.595Z",
+  "conditions": "local production build (next start), Edge headless, 1440x900, no throttling",
+  "pages": {
+    "/": {
+      "ttfb_ms": 7,
+      "dom_content_loaded_ms": 50,
+      "load_ms": 94,
+      "lcp_ms": 188,
+      "cls": 0.0178,
+      "inp_ms": 24,
+      "js_requests": 21,
+      "js_transfer_kb": 270
+    },
+    "/live": {
+      "ttfb_ms": 6,
+      "dom_content_loaded_ms": 40,
+      "load_ms": 131,
+      "lcp_ms": 156,
+      "cls": 0.0004,
+      "inp_ms": 0,
+      "js_requests": 21,
+      "js_transfer_kb": 270
+    },
+    "/image": {
+      "ttfb_ms": 6,
+      "dom_content_loaded_ms": 46,
+      "load_ms": 125,
+      "lcp_ms": 100,
+      "cls": 0.0004,
+      "inp_ms": 24,
+      "js_requests": 21,
+      "js_transfer_kb": 270
+    },
+    "/video": {
+      "ttfb_ms": 8,
+      "dom_content_loaded_ms": 47,
+      "load_ms": 87,
+      "lcp_ms": 156,
+      "cls": 0.0004,
+      "inp_ms": 24,
+      "js_requests": 21,
+      "js_transfer_kb": 270
+    },
+    "/lanes": {
+      "ttfb_ms": 6,
+      "dom_content_loaded_ms": 46,
+      "load_ms": 144,
+      "lcp_ms": 172,
+      "cls": 0.0004,
+      "inp_ms": 0,
+      "js_requests": 21,
+      "js_transfer_kb": 270
+    },
+    "/visibility": {
+      "ttfb_ms": 6,
+      "dom_content_loaded_ms": 45,
+      "load_ms": 153,
+      "lcp_ms": 136,
+      "cls": 0.0004,
+      "inp_ms": 0,
+      "js_requests": 21,
+      "js_transfer_kb": 270
+    },
+    "/lab": {
+      "ttfb_ms": 7,
+      "dom_content_loaded_ms": 52,
+      "load_ms": 143,
+      "lcp_ms": 164,
+      "cls": 0.0301,
+      "inp_ms": 24,
+      "js_requests": 21,
+      "js_transfer_kb": 270
+    },
+    "/history": {
+      "ttfb_ms": 6,
+      "dom_content_loaded_ms": 42,
+      "load_ms": 81,
+      "lcp_ms": 132,
+      "cls": 0.0004,
+      "inp_ms": 0,
+      "js_requests": 21,
+      "js_transfer_kb": 270
+    },
+    "/settings": {
+      "ttfb_ms": 7,
+      "dom_content_loaded_ms": 47,
+      "load_ms": 146,
+      "lcp_ms": 172,
+      "cls": 0.0007,
+      "inp_ms": 16,
+      "js_requests": 21,
+      "js_transfer_kb": 270
+    }
+  },
+  "api": {
+    "health_median_ms": 3.7,
+    "image_analysis_960x540_median_ms": 137
+  },
+  "bundle": {
+    "client_js_files": 29,
+    "total_raw_kb": 976,
+    "total_gzip_kb": 326
+  }
+}

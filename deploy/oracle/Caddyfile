@@ -1,0 +1,14 @@
+# Automatic Let's Encrypt certificate for $DOMAIN; WebSockets (/ws/*) are proxied transparently.
+{$DOMAIN} {
+	encode zstd gzip
+	request_body {
+		max_size 210MB
+	}
+	# Optional private deployment: only allow known client networks. (HTTP basic auth would break the
+	# app, because the browser's cross-origin fetch from Vercel does not send credentials.)
+	# @blocked not remote_ip 203.0.113.0/24
+	# respond @blocked 403
+	reverse_proxy backend:8000 {
+		header_up X-Forwarded-For {remote_host}
+	}
+}

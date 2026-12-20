@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+backend/storage/
+backend/.env
+backend/models/*.pt
+.pytest_cache/
+
+# Tooling environments (export / DirectML benchmark)
+tools/.venv-*/
+tools/req-dml.txt
+
+# Deployment secrets
+deploy/**/.env
+
+# OS / editor
+desktop.ini
+folder.ico
+.DS_Store
+
+# Personal test footage and anything derived from it - never publish
+testdata/
+
+# Local tooling
+.claude/
+
