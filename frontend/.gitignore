@@ -47,3 +47,5 @@ next-env.d.ts
 /e2e/.report
 /e2e/.screens
 
+.vercel
+.env*
