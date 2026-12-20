@@ -34,6 +34,7 @@ class PipelineOptions(BaseModel):
     dehaze: bool = True
     dehaze_strength: float = Field(0.95, ge=0.3, le=1.0)
     auto_strength: bool = True
+    contrast_boost: bool = True  # local-contrast "visibility boost" after dehazing
     lanes: bool = True
     objects: bool = True
     detect_on: Literal["enhanced", "original"] = "enhanced"
@@ -167,7 +168,8 @@ class VisionPipeline:
         dehaze_info = None
         if options.dehaze:
             dehazer = session.dehazer if session else Dehazer()
-            dehazer.params = DehazeParams(strength=options.dehaze_strength, auto_strength=options.auto_strength)
+            dehazer.params = DehazeParams(strength=options.dehaze_strength, auto_strength=options.auto_strength,
+                                          contrast_boost=options.contrast_boost)
             enhanced, dehaze_info = dehazer(bgr, temporal=temporal, haze_index=vis["haze_index"])
             timings["dehaze"] = dehaze_info["ms"]
         else:

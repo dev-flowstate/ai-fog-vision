@@ -141,6 +141,21 @@ Local, Vercel, Oracle and GPU migration instructions, plus the full environment-
 | Security checks | ◐ controls implemented and tested (validation, limits, CORS/origin, auth gates, traversal); no external audit; single-tenant model |
 | No major unresolved bugs | ◐ none known in tested paths; limitations below |
 
+## 14b. Real night-fog footage (added 2026-12-20, 21:00)
+
+Three in-car phone clips (464×832, night, dense fog/smog, dashboard in frame; not published) exposed issues
+the synthetic tests missed. Each was fixed and re-measured:
+
+| Issue on real footage | Fix | Result |
+|---|---|---|
+| Fog removal made night video 48–84% darker, with banding | Airlight floor removed; strength scales down in dim scenes; brightness-loss limit for dim scenes | Brightness change −1% to −5%, no banding |
+| Fog removal barely visible at night | Visibility boost stage: CLAHE on lightness + shadow lift (on by default, toggle in settings) | Clearly more legible; also reveals compression banding already in the source |
+| False lanes on speedometer arcs, lamps, glare | Lanes on original frame at night (`lanes_on=auto`), geometric plausibility, light-blob filter, 3-of-5 frame confirmation | Clips with no markings: 0% false-lane frames; clip with vehicles/lamps: 60% → 29% |
+| Fog read as "clear" with the dashboard in frame | (framing) analysing the windshield region only | Moderate/dense readings matching the footage; a crop setting is not in the app yet |
+
+Synthetic benchmarks were re-run after every fix: lane F1 0.613 (TP 96 / FP 0) and dehaze PSNR gains are
+unchanged.
+
 ## 15. Known limitations
 
 - **No real foggy road footage was tested.** Quality numbers come from simulated fog. The only real photos used

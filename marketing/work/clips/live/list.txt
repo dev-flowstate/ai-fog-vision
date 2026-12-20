@@ -1,0 +1,627 @@
+file 'E:/Smog sceener/marketing/work/clips/live/f00000.jpg'
+duration 0.2040
+file 'E:/Smog sceener/marketing/work/clips/live/f00001.jpg'
+duration 0.1540
+file 'E:/Smog sceener/marketing/work/clips/live/f00002.jpg'
+duration 0.0270
+file 'E:/Smog sceener/marketing/work/clips/live/f00003.jpg'
+duration 0.0120
+file 'E:/Smog sceener/marketing/work/clips/live/f00004.jpg'
+duration 0.0130
+file 'E:/Smog sceener/marketing/work/clips/live/f00005.jpg'
+duration 0.0810
+file 'E:/Smog sceener/marketing/work/clips/live/f00006.jpg'
+duration 0.0110
+file 'E:/Smog sceener/marketing/work/clips/live/f00007.jpg'
+duration 0.5050
+file 'E:/Smog sceener/marketing/work/clips/live/f00008.jpg'
+duration 0.0460
+file 'E:/Smog sceener/marketing/work/clips/live/f00009.jpg'
+duration 0.0170
+file 'E:/Smog sceener/marketing/work/clips/live/f00010.jpg'
+duration 0.0450
+file 'E:/Smog sceener/marketing/work/clips/live/f00011.jpg'
+duration 0.0170
+file 'E:/Smog sceener/marketing/work/clips/live/f00012.jpg'
+duration 0.0310
+file 'E:/Smog sceener/marketing/work/clips/live/f00013.jpg'
+duration 0.0090
+file 'E:/Smog sceener/marketing/work/clips/live/f00014.jpg'
+duration 0.0170
+file 'E:/Smog sceener/marketing/work/clips/live/f00015.jpg'
+duration 0.0070
+file 'E:/Smog sceener/marketing/work/clips/live/f00016.jpg'
+duration 0.0420
+file 'E:/Smog sceener/marketing/work/clips/live/f00017.jpg'
+duration 0.0120
+file 'E:/Smog sceener/marketing/work/clips/live/f00018.jpg'
+duration 0.0120
+file 'E:/Smog sceener/marketing/work/clips/live/f00019.jpg'
+duration 0.0320
+file 'E:/Smog sceener/marketing/work/clips/live/f00020.jpg'
+duration 0.0160
+file 'E:/Smog sceener/marketing/work/clips/live/f00021.jpg'
+duration 0.0230
+file 'E:/Smog sceener/marketing/work/clips/live/f00022.jpg'
+duration 0.0210
+file 'E:/Smog sceener/marketing/work/clips/live/f00023.jpg'
+duration 0.0200
+file 'E:/Smog sceener/marketing/work/clips/live/f00024.jpg'
+duration 0.0320
+file 'E:/Smog sceener/marketing/work/clips/live/f00025.jpg'
+duration 0.0470
+file 'E:/Smog sceener/marketing/work/clips/live/f00026.jpg'
+duration 0.0040
+file 'E:/Smog sceener/marketing/work/clips/live/f00027.jpg'
+duration 0.0020
+file 'E:/Smog sceener/marketing/work/clips/live/f00028.jpg'
+duration 0.0650
+file 'E:/Smog sceener/marketing/work/clips/live/f00029.jpg'
+duration 0.0130
+file 'E:/Smog sceener/marketing/work/clips/live/f00030.jpg'
+duration 0.0360
+file 'E:/Smog sceener/marketing/work/clips/live/f00031.jpg'
+duration 0.0080
+file 'E:/Smog sceener/marketing/work/clips/live/f00032.jpg'
+duration 0.0160
+file 'E:/Smog sceener/marketing/work/clips/live/f00033.jpg'
+duration 0.0160
+file 'E:/Smog sceener/marketing/work/clips/live/f00034.jpg'
+duration 0.0370
+file 'E:/Smog sceener/marketing/work/clips/live/f00035.jpg'
+duration 0.0870
+file 'E:/Smog sceener/marketing/work/clips/live/f00036.jpg'
+duration 0.0060
+file 'E:/Smog sceener/marketing/work/clips/live/f00037.jpg'
+duration 0.0270
+file 'E:/Smog sceener/marketing/work/clips/live/f00038.jpg'
+duration 0.0370
+file 'E:/Smog sceener/marketing/work/clips/live/f00039.jpg'
+duration 0.0680
+file 'E:/Smog sceener/marketing/work/clips/live/f00040.jpg'
+duration 0.0210
+file 'E:/Smog sceener/marketing/work/clips/live/f00041.jpg'
+duration 0.0310
+file 'E:/Smog sceener/marketing/work/clips/live/f00042.jpg'
+duration 0.0760
+file 'E:/Smog sceener/marketing/work/clips/live/f00043.jpg'
+duration 0.0370
+file 'E:/Smog sceener/marketing/work/clips/live/f00044.jpg'
+duration 0.0040
+file 'E:/Smog sceener/marketing/work/clips/live/f00045.jpg'
+duration 0.0270
+file 'E:/Smog sceener/marketing/work/clips/live/f00046.jpg'
+duration 0.0800
+file 'E:/Smog sceener/marketing/work/clips/live/f00047.jpg'
+duration 0.0370
+file 'E:/Smog sceener/marketing/work/clips/live/f00048.jpg'
+duration 0.0070
+file 'E:/Smog sceener/marketing/work/clips/live/f00049.jpg'
+duration 0.0590
+file 'E:/Smog sceener/marketing/work/clips/live/f00050.jpg'
+duration 0.0310
+file 'E:/Smog sceener/marketing/work/clips/live/f00051.jpg'
+duration 0.0120
+file 'E:/Smog sceener/marketing/work/clips/live/f00052.jpg'
+duration 0.0320
+file 'E:/Smog sceener/marketing/work/clips/live/f00053.jpg'
+duration 0.0680
+file 'E:/Smog sceener/marketing/work/clips/live/f00054.jpg'
+duration 0.0340
+file 'E:/Smog sceener/marketing/work/clips/live/f00055.jpg'
+duration 0.0230
+file 'E:/Smog sceener/marketing/work/clips/live/f00056.jpg'
+duration 0.0890
+file 'E:/Smog sceener/marketing/work/clips/live/f00057.jpg'
+duration 0.0080
+file 'E:/Smog sceener/marketing/work/clips/live/f00058.jpg'
+duration 0.0640
+file 'E:/Smog sceener/marketing/work/clips/live/f00059.jpg'
+duration 0.0400
+file 'E:/Smog sceener/marketing/work/clips/live/f00060.jpg'
+duration 0.0230
+file 'E:/Smog sceener/marketing/work/clips/live/f00061.jpg'
+duration 0.0420
+file 'E:/Smog sceener/marketing/work/clips/live/f00062.jpg'
+duration 0.0940
+file 'E:/Smog sceener/marketing/work/clips/live/f00063.jpg'
+duration 0.0320
+file 'E:/Smog sceener/marketing/work/clips/live/f00064.jpg'
+duration 0.0190
+file 'E:/Smog sceener/marketing/work/clips/live/f00065.jpg'
+duration 0.0030
+file 'E:/Smog sceener/marketing/work/clips/live/f00066.jpg'
+duration 0.0620
+file 'E:/Smog sceener/marketing/work/clips/live/f00067.jpg'
+duration 0.0910
+file 'E:/Smog sceener/marketing/work/clips/live/f00068.jpg'
+duration 0.0230
+file 'E:/Smog sceener/marketing/work/clips/live/f00069.jpg'
+duration 0.0180
+file 'E:/Smog sceener/marketing/work/clips/live/f00070.jpg'
+duration 0.0040
+file 'E:/Smog sceener/marketing/work/clips/live/f00071.jpg'
+duration 0.0550
+file 'E:/Smog sceener/marketing/work/clips/live/f00072.jpg'
+duration 0.3470
+file 'E:/Smog sceener/marketing/work/clips/live/f00073.jpg'
+duration 0.0280
+file 'E:/Smog sceener/marketing/work/clips/live/f00074.jpg'
+duration 0.0120
+file 'E:/Smog sceener/marketing/work/clips/live/f00075.jpg'
+duration 0.0250
+file 'E:/Smog sceener/marketing/work/clips/live/f00076.jpg'
+duration 0.0760
+file 'E:/Smog sceener/marketing/work/clips/live/f00077.jpg'
+duration 0.0170
+file 'E:/Smog sceener/marketing/work/clips/live/f00078.jpg'
+duration 0.0060
+file 'E:/Smog sceener/marketing/work/clips/live/f00079.jpg'
+duration 0.4360
+file 'E:/Smog sceener/marketing/work/clips/live/f00080.jpg'
+duration 0.2260
+file 'E:/Smog sceener/marketing/work/clips/live/f00081.jpg'
+duration 0.0410
+file 'E:/Smog sceener/marketing/work/clips/live/f00082.jpg'
+duration 0.1720
+file 'E:/Smog sceener/marketing/work/clips/live/f00083.jpg'
+duration 0.0330
+file 'E:/Smog sceener/marketing/work/clips/live/f00084.jpg'
+duration 0.0040
+file 'E:/Smog sceener/marketing/work/clips/live/f00085.jpg'
+duration 0.0250
+file 'E:/Smog sceener/marketing/work/clips/live/f00086.jpg'
+duration 0.1090
+file 'E:/Smog sceener/marketing/work/clips/live/f00087.jpg'
+duration 0.2930
+file 'E:/Smog sceener/marketing/work/clips/live/f00088.jpg'
+duration 0.1270
+file 'E:/Smog sceener/marketing/work/clips/live/f00089.jpg'
+duration 0.0110
+file 'E:/Smog sceener/marketing/work/clips/live/f00090.jpg'
+duration 0.0530
+file 'E:/Smog sceener/marketing/work/clips/live/f00091.jpg'
+duration 0.0150
+file 'E:/Smog sceener/marketing/work/clips/live/f00092.jpg'
+duration 0.0080
+file 'E:/Smog sceener/marketing/work/clips/live/f00093.jpg'
+duration 0.0640
+file 'E:/Smog sceener/marketing/work/clips/live/f00094.jpg'
+duration 0.2130
+file 'E:/Smog sceener/marketing/work/clips/live/f00095.jpg'
+duration 0.1940
+file 'E:/Smog sceener/marketing/work/clips/live/f00096.jpg'
+duration 0.3530
+file 'E:/Smog sceener/marketing/work/clips/live/f00097.jpg'
+duration 0.0630
+file 'E:/Smog sceener/marketing/work/clips/live/f00098.jpg'
+duration 0.0800
+file 'E:/Smog sceener/marketing/work/clips/live/f00099.jpg'
+duration 0.0280
+file 'E:/Smog sceener/marketing/work/clips/live/f00100.jpg'
+duration 0.0070
+file 'E:/Smog sceener/marketing/work/clips/live/f00101.jpg'
+duration 0.0220
+file 'E:/Smog sceener/marketing/work/clips/live/f00102.jpg'
+duration 0.0560
+file 'E:/Smog sceener/marketing/work/clips/live/f00103.jpg'
+duration 0.0580
+file 'E:/Smog sceener/marketing/work/clips/live/f00104.jpg'
+duration 0.0040
+file 'E:/Smog sceener/marketing/work/clips/live/f00105.jpg'
+duration 0.0770
+file 'E:/Smog sceener/marketing/work/clips/live/f00106.jpg'
+duration 0.0190
+file 'E:/Smog sceener/marketing/work/clips/live/f00107.jpg'
+duration 0.0330
+file 'E:/Smog sceener/marketing/work/clips/live/f00108.jpg'
+duration 0.0090
+file 'E:/Smog sceener/marketing/work/clips/live/f00109.jpg'
+duration 0.0630
+file 'E:/Smog sceener/marketing/work/clips/live/f00110.jpg'
+duration 0.0580
+file 'E:/Smog sceener/marketing/work/clips/live/f00111.jpg'
+duration 0.0080
+file 'E:/Smog sceener/marketing/work/clips/live/f00112.jpg'
+duration 0.0950
+file 'E:/Smog sceener/marketing/work/clips/live/f00113.jpg'
+duration 0.0030
+file 'E:/Smog sceener/marketing/work/clips/live/f00114.jpg'
+duration 0.0310
+file 'E:/Smog sceener/marketing/work/clips/live/f00115.jpg'
+duration 0.0240
+file 'E:/Smog sceener/marketing/work/clips/live/f00116.jpg'
+duration 0.1080
+file 'E:/Smog sceener/marketing/work/clips/live/f00117.jpg'
+duration 0.0840
+file 'E:/Smog sceener/marketing/work/clips/live/f00118.jpg'
+duration 0.5530
+file 'E:/Smog sceener/marketing/work/clips/live/f00119.jpg'
+duration 0.3030
+file 'E:/Smog sceener/marketing/work/clips/live/f00120.jpg'
+duration 0.0030
+file 'E:/Smog sceener/marketing/work/clips/live/f00121.jpg'
+duration 0.1860
+file 'E:/Smog sceener/marketing/work/clips/live/f00122.jpg'
+duration 0.0110
+file 'E:/Smog sceener/marketing/work/clips/live/f00123.jpg'
+duration 0.0160
+file 'E:/Smog sceener/marketing/work/clips/live/f00124.jpg'
+duration 0.0600
+file 'E:/Smog sceener/marketing/work/clips/live/f00125.jpg'
+duration 0.0650
+file 'E:/Smog sceener/marketing/work/clips/live/f00126.jpg'
+duration 0.0120
+file 'E:/Smog sceener/marketing/work/clips/live/f00127.jpg'
+duration 0.0640
+file 'E:/Smog sceener/marketing/work/clips/live/f00128.jpg'
+duration 0.0510
+file 'E:/Smog sceener/marketing/work/clips/live/f00129.jpg'
+duration 0.0060
+file 'E:/Smog sceener/marketing/work/clips/live/f00130.jpg'
+duration 0.0650
+file 'E:/Smog sceener/marketing/work/clips/live/f00131.jpg'
+duration 0.0560
+file 'E:/Smog sceener/marketing/work/clips/live/f00132.jpg'
+duration 0.0160
+file 'E:/Smog sceener/marketing/work/clips/live/f00133.jpg'
+duration 0.0180
+file 'E:/Smog sceener/marketing/work/clips/live/f00134.jpg'
+duration 0.0480
+file 'E:/Smog sceener/marketing/work/clips/live/f00135.jpg'
+duration 0.0270
+file 'E:/Smog sceener/marketing/work/clips/live/f00136.jpg'
+duration 0.0060
+file 'E:/Smog sceener/marketing/work/clips/live/f00137.jpg'
+duration 0.0120
+file 'E:/Smog sceener/marketing/work/clips/live/f00138.jpg'
+duration 0.0400
+file 'E:/Smog sceener/marketing/work/clips/live/f00139.jpg'
+duration 0.0160
+file 'E:/Smog sceener/marketing/work/clips/live/f00140.jpg'
+duration 0.0070
+file 'E:/Smog sceener/marketing/work/clips/live/f00141.jpg'
+duration 0.0530
+file 'E:/Smog sceener/marketing/work/clips/live/f00142.jpg'
+duration 0.0150
+file 'E:/Smog sceener/marketing/work/clips/live/f00143.jpg'
+duration 0.0180
+file 'E:/Smog sceener/marketing/work/clips/live/f00144.jpg'
+duration 0.0050
+file 'E:/Smog sceener/marketing/work/clips/live/f00145.jpg'
+duration 0.0250
+file 'E:/Smog sceener/marketing/work/clips/live/f00146.jpg'
+duration 0.0500
+file 'E:/Smog sceener/marketing/work/clips/live/f00147.jpg'
+duration 0.0060
+file 'E:/Smog sceener/marketing/work/clips/live/f00148.jpg'
+duration 0.0320
+file 'E:/Smog sceener/marketing/work/clips/live/f00149.jpg'
+duration 0.2130
+file 'E:/Smog sceener/marketing/work/clips/live/f00150.jpg'
+duration 0.0100
+file 'E:/Smog sceener/marketing/work/clips/live/f00151.jpg'
+duration 0.0410
+file 'E:/Smog sceener/marketing/work/clips/live/f00152.jpg'
+duration 0.2400
+file 'E:/Smog sceener/marketing/work/clips/live/f00153.jpg'
+duration 0.0140
+file 'E:/Smog sceener/marketing/work/clips/live/f00154.jpg'
+duration 0.0120
+file 'E:/Smog sceener/marketing/work/clips/live/f00155.jpg'
+duration 0.1520
+file 'E:/Smog sceener/marketing/work/clips/live/f00156.jpg'
+duration 0.0130
+file 'E:/Smog sceener/marketing/work/clips/live/f00157.jpg'
+duration 0.1800
+file 'E:/Smog sceener/marketing/work/clips/live/f00158.jpg'
+duration 0.3650
+file 'E:/Smog sceener/marketing/work/clips/live/f00159.jpg'
+duration 0.0100
+file 'E:/Smog sceener/marketing/work/clips/live/f00160.jpg'
+duration 0.0500
+file 'E:/Smog sceener/marketing/work/clips/live/f00161.jpg'
+duration 0.1950
+file 'E:/Smog sceener/marketing/work/clips/live/f00162.jpg'
+duration 0.0170
+file 'E:/Smog sceener/marketing/work/clips/live/f00163.jpg'
+duration 0.0120
+file 'E:/Smog sceener/marketing/work/clips/live/f00164.jpg'
+duration 0.0470
+file 'E:/Smog sceener/marketing/work/clips/live/f00165.jpg'
+duration 0.0070
+file 'E:/Smog sceener/marketing/work/clips/live/f00166.jpg'
+duration 0.0420
+file 'E:/Smog sceener/marketing/work/clips/live/f00167.jpg'
+duration 0.0250
+file 'E:/Smog sceener/marketing/work/clips/live/f00168.jpg'
+duration 0.3950
+file 'E:/Smog sceener/marketing/work/clips/live/f00169.jpg'
+duration 0.1000
+file 'E:/Smog sceener/marketing/work/clips/live/f00170.jpg'
+duration 0.0110
+file 'E:/Smog sceener/marketing/work/clips/live/f00171.jpg'
+duration 0.5000
+file 'E:/Smog sceener/marketing/work/clips/live/f00172.jpg'
+duration 0.0080
+file 'E:/Smog sceener/marketing/work/clips/live/f00173.jpg'
+duration 0.0010
+file 'E:/Smog sceener/marketing/work/clips/live/f00174.jpg'
+duration 0.0860
+file 'E:/Smog sceener/marketing/work/clips/live/f00175.jpg'
+duration 0.0080
+file 'E:/Smog sceener/marketing/work/clips/live/f00176.jpg'
+duration 0.0090
+file 'E:/Smog sceener/marketing/work/clips/live/f00177.jpg'
+duration 0.0530
+file 'E:/Smog sceener/marketing/work/clips/live/f00178.jpg'
+duration 0.0160
+file 'E:/Smog sceener/marketing/work/clips/live/f00179.jpg'
+duration 0.0290
+file 'E:/Smog sceener/marketing/work/clips/live/f00180.jpg'
+duration 0.0090
+file 'E:/Smog sceener/marketing/work/clips/live/f00181.jpg'
+duration 0.0140
+file 'E:/Smog sceener/marketing/work/clips/live/f00182.jpg'
+duration 0.0410
+file 'E:/Smog sceener/marketing/work/clips/live/f00183.jpg'
+duration 0.0120
+file 'E:/Smog sceener/marketing/work/clips/live/f00184.jpg'
+duration 0.0600
+file 'E:/Smog sceener/marketing/work/clips/live/f00185.jpg'
+duration 0.0140
+file 'E:/Smog sceener/marketing/work/clips/live/f00186.jpg'
+duration 0.0350
+file 'E:/Smog sceener/marketing/work/clips/live/f00187.jpg'
+duration 0.0040
+file 'E:/Smog sceener/marketing/work/clips/live/f00188.jpg'
+duration 0.0290
+file 'E:/Smog sceener/marketing/work/clips/live/f00189.jpg'
+duration 0.0080
+file 'E:/Smog sceener/marketing/work/clips/live/f00190.jpg'
+duration 0.0770
+file 'E:/Smog sceener/marketing/work/clips/live/f00191.jpg'
+duration 0.0100
+file 'E:/Smog sceener/marketing/work/clips/live/f00192.jpg'
+duration 0.0020
+file 'E:/Smog sceener/marketing/work/clips/live/f00193.jpg'
+duration 0.0720
+file 'E:/Smog sceener/marketing/work/clips/live/f00194.jpg'
+duration 0.0160
+file 'E:/Smog sceener/marketing/work/clips/live/f00195.jpg'
+duration 0.0400
+file 'E:/Smog sceener/marketing/work/clips/live/f00196.jpg'
+duration 0.0150
+file 'E:/Smog sceener/marketing/work/clips/live/f00197.jpg'
+duration 0.0120
+file 'E:/Smog sceener/marketing/work/clips/live/f00198.jpg'
+duration 0.0340
+file 'E:/Smog sceener/marketing/work/clips/live/f00199.jpg'
+duration 0.0300
+file 'E:/Smog sceener/marketing/work/clips/live/f00200.jpg'
+duration 0.0660
+file 'E:/Smog sceener/marketing/work/clips/live/f00201.jpg'
+duration 0.0100
+file 'E:/Smog sceener/marketing/work/clips/live/f00202.jpg'
+duration 0.0190
+file 'E:/Smog sceener/marketing/work/clips/live/f00203.jpg'
+duration 0.0340
+file 'E:/Smog sceener/marketing/work/clips/live/f00204.jpg'
+duration 0.0130
+file 'E:/Smog sceener/marketing/work/clips/live/f00205.jpg'
+duration 0.0110
+file 'E:/Smog sceener/marketing/work/clips/live/f00206.jpg'
+duration 0.0380
+file 'E:/Smog sceener/marketing/work/clips/live/f00207.jpg'
+duration 0.0180
+file 'E:/Smog sceener/marketing/work/clips/live/f00208.jpg'
+duration 0.0530
+file 'E:/Smog sceener/marketing/work/clips/live/f00209.jpg'
+duration 0.0070
+file 'E:/Smog sceener/marketing/work/clips/live/f00210.jpg'
+duration 0.0150
+file 'E:/Smog sceener/marketing/work/clips/live/f00211.jpg'
+duration 0.0520
+file 'E:/Smog sceener/marketing/work/clips/live/f00212.jpg'
+duration 0.0350
+file 'E:/Smog sceener/marketing/work/clips/live/f00213.jpg'
+duration 0.0030
+file 'E:/Smog sceener/marketing/work/clips/live/f00214.jpg'
+duration 0.0450
+file 'E:/Smog sceener/marketing/work/clips/live/f00215.jpg'
+duration 0.0080
+file 'E:/Smog sceener/marketing/work/clips/live/f00216.jpg'
+duration 0.0100
+file 'E:/Smog sceener/marketing/work/clips/live/f00217.jpg'
+duration 0.0470
+file 'E:/Smog sceener/marketing/work/clips/live/f00218.jpg'
+duration 0.0590
+file 'E:/Smog sceener/marketing/work/clips/live/f00219.jpg'
+duration 0.0040
+file 'E:/Smog sceener/marketing/work/clips/live/f00220.jpg'
+duration 0.0750
+file 'E:/Smog sceener/marketing/work/clips/live/f00221.jpg'
+duration 0.0130
+file 'E:/Smog sceener/marketing/work/clips/live/f00222.jpg'
+duration 0.0270
+file 'E:/Smog sceener/marketing/work/clips/live/f00223.jpg'
+duration 0.0210
+file 'E:/Smog sceener/marketing/work/clips/live/f00224.jpg'
+duration 0.1770
+file 'E:/Smog sceener/marketing/work/clips/live/f00225.jpg'
+duration 0.2390
+file 'E:/Smog sceener/marketing/work/clips/live/f00226.jpg'
+duration 0.0310
+file 'E:/Smog sceener/marketing/work/clips/live/f00227.jpg'
+duration 0.0670
+file 'E:/Smog sceener/marketing/work/clips/live/f00228.jpg'
+duration 0.0100
+file 'E:/Smog sceener/marketing/work/clips/live/f00229.jpg'
+duration 0.0450
+file 'E:/Smog sceener/marketing/work/clips/live/f00230.jpg'
+duration 0.0680
+file 'E:/Smog sceener/marketing/work/clips/live/f00231.jpg'
+duration 0.0280
+file 'E:/Smog sceener/marketing/work/clips/live/f00232.jpg'
+duration 0.0180
+file 'E:/Smog sceener/marketing/work/clips/live/f00233.jpg'
+duration 0.0230
+file 'E:/Smog sceener/marketing/work/clips/live/f00234.jpg'
+duration 0.0850
+file 'E:/Smog sceener/marketing/work/clips/live/f00235.jpg'
+duration 0.0200
+file 'E:/Smog sceener/marketing/work/clips/live/f00236.jpg'
+duration 0.0280
+file 'E:/Smog sceener/marketing/work/clips/live/f00237.jpg'
+duration 0.0960
+file 'E:/Smog sceener/marketing/work/clips/live/f00238.jpg'
+duration 0.0080
+file 'E:/Smog sceener/marketing/work/clips/live/f00239.jpg'
+duration 0.0240
+file 'E:/Smog sceener/marketing/work/clips/live/f00240.jpg'
+duration 0.0820
+file 'E:/Smog sceener/marketing/work/clips/live/f00241.jpg'
+duration 0.0060
+file 'E:/Smog sceener/marketing/work/clips/live/f00242.jpg'
+duration 0.0610
+file 'E:/Smog sceener/marketing/work/clips/live/f00243.jpg'
+duration 0.0700
+file 'E:/Smog sceener/marketing/work/clips/live/f00244.jpg'
+duration 0.0150
+file 'E:/Smog sceener/marketing/work/clips/live/f00245.jpg'
+duration 0.0070
+file 'E:/Smog sceener/marketing/work/clips/live/f00246.jpg'
+duration 0.0440
+file 'E:/Smog sceener/marketing/work/clips/live/f00247.jpg'
+duration 0.0660
+file 'E:/Smog sceener/marketing/work/clips/live/f00248.jpg'
+duration 0.0650
+file 'E:/Smog sceener/marketing/work/clips/live/f00249.jpg'
+duration 0.0570
+file 'E:/Smog sceener/marketing/work/clips/live/f00250.jpg'
+duration 0.0080
+file 'E:/Smog sceener/marketing/work/clips/live/f00251.jpg'
+duration 0.0700
+file 'E:/Smog sceener/marketing/work/clips/live/f00252.jpg'
+duration 0.0300
+file 'E:/Smog sceener/marketing/work/clips/live/f00253.jpg'
+duration 0.0380
+file 'E:/Smog sceener/marketing/work/clips/live/f00254.jpg'
+duration 0.0600
+file 'E:/Smog sceener/marketing/work/clips/live/f00255.jpg'
+duration 0.0530
+file 'E:/Smog sceener/marketing/work/clips/live/f00256.jpg'
+duration 0.0100
+file 'E:/Smog sceener/marketing/work/clips/live/f00257.jpg'
+duration 0.0110
+file 'E:/Smog sceener/marketing/work/clips/live/f00258.jpg'
+duration 0.0730
+file 'E:/Smog sceener/marketing/work/clips/live/f00259.jpg'
+duration 0.0240
+file 'E:/Smog sceener/marketing/work/clips/live/f00260.jpg'
+duration 0.0320
+file 'E:/Smog sceener/marketing/work/clips/live/f00261.jpg'
+duration 0.0600
+file 'E:/Smog sceener/marketing/work/clips/live/f00262.jpg'
+duration 0.0380
+file 'E:/Smog sceener/marketing/work/clips/live/f00263.jpg'
+duration 0.0060
+file 'E:/Smog sceener/marketing/work/clips/live/f00264.jpg'
+duration 0.0910
+file 'E:/Smog sceener/marketing/work/clips/live/f00265.jpg'
+duration 0.0420
+file 'E:/Smog sceener/marketing/work/clips/live/f00266.jpg'
+duration 0.0250
+file 'E:/Smog sceener/marketing/work/clips/live/f00267.jpg'
+duration 0.0820
+file 'E:/Smog sceener/marketing/work/clips/live/f00268.jpg'
+duration 0.0100
+file 'E:/Smog sceener/marketing/work/clips/live/f00269.jpg'
+duration 0.0610
+file 'E:/Smog sceener/marketing/work/clips/live/f00270.jpg'
+duration 0.0520
+file 'E:/Smog sceener/marketing/work/clips/live/f00271.jpg'
+duration 0.0850
+file 'E:/Smog sceener/marketing/work/clips/live/f00272.jpg'
+duration 0.0240
+file 'E:/Smog sceener/marketing/work/clips/live/f00273.jpg'
+duration 0.0210
+file 'E:/Smog sceener/marketing/work/clips/live/f00274.jpg'
+duration 0.0660
+file 'E:/Smog sceener/marketing/work/clips/live/f00275.jpg'
+duration 0.0630
+file 'E:/Smog sceener/marketing/work/clips/live/f00276.jpg'
+duration 0.0100
+file 'E:/Smog sceener/marketing/work/clips/live/f00277.jpg'
+duration 0.0660
+file 'E:/Smog sceener/marketing/work/clips/live/f00278.jpg'
+duration 0.0690
+file 'E:/Smog sceener/marketing/work/clips/live/f00279.jpg'
+duration 0.0550
+file 'E:/Smog sceener/marketing/work/clips/live/f00280.jpg'
+duration 0.0660
+file 'E:/Smog sceener/marketing/work/clips/live/f00281.jpg'
+duration 0.0110
+file 'E:/Smog sceener/marketing/work/clips/live/f00282.jpg'
+duration 0.0820
+file 'E:/Smog sceener/marketing/work/clips/live/f00283.jpg'
+duration 0.0580
+file 'E:/Smog sceener/marketing/work/clips/live/f00284.jpg'
+duration 0.0090
+file 'E:/Smog sceener/marketing/work/clips/live/f00285.jpg'
+duration 0.0410
+file 'E:/Smog sceener/marketing/work/clips/live/f00286.jpg'
+duration 0.0670
+file 'E:/Smog sceener/marketing/work/clips/live/f00287.jpg'
+duration 0.0080
+file 'E:/Smog sceener/marketing/work/clips/live/f00288.jpg'
+duration 0.0630
+file 'E:/Smog sceener/marketing/work/clips/live/f00289.jpg'
+duration 0.0760
+file 'E:/Smog sceener/marketing/work/clips/live/f00290.jpg'
+duration 0.0090
+file 'E:/Smog sceener/marketing/work/clips/live/f00291.jpg'
+duration 0.0690
+file 'E:/Smog sceener/marketing/work/clips/live/f00292.jpg'
+duration 0.0540
+file 'E:/Smog sceener/marketing/work/clips/live/f00293.jpg'
+duration 0.0130
+file 'E:/Smog sceener/marketing/work/clips/live/f00294.jpg'
+duration 0.0900
+file 'E:/Smog sceener/marketing/work/clips/live/f00295.jpg'
+duration 0.0460
+file 'E:/Smog sceener/marketing/work/clips/live/f00296.jpg'
+duration 0.0680
+file 'E:/Smog sceener/marketing/work/clips/live/f00297.jpg'
+duration 0.0570
+file 'E:/Smog sceener/marketing/work/clips/live/f00298.jpg'
+duration 0.0540
+file 'E:/Smog sceener/marketing/work/clips/live/f00299.jpg'
+duration 0.0860
+file 'E:/Smog sceener/marketing/work/clips/live/f00300.jpg'
+duration 0.0210
+file 'E:/Smog sceener/marketing/work/clips/live/f00301.jpg'
+duration 0.0300
+file 'E:/Smog sceener/marketing/work/clips/live/f00302.jpg'
+duration 0.0830
+file 'E:/Smog sceener/marketing/work/clips/live/f00303.jpg'
+duration 0.0150
+file 'E:/Smog sceener/marketing/work/clips/live/f00304.jpg'
+duration 0.0410
+file 'E:/Smog sceener/marketing/work/clips/live/f00305.jpg'
+duration 0.1020
+file 'E:/Smog sceener/marketing/work/clips/live/f00306.jpg'
+duration 0.0120
+file 'E:/Smog sceener/marketing/work/clips/live/f00307.jpg'
+duration 0.0290
+file 'E:/Smog sceener/marketing/work/clips/live/f00308.jpg'
+duration 0.0570
+file 'E:/Smog sceener/marketing/work/clips/live/f00309.jpg'
+duration 0.0580
+file 'E:/Smog sceener/marketing/work/clips/live/f00310.jpg'
+duration 0.0060
+file 'E:/Smog sceener/marketing/work/clips/live/f00311.jpg'
+duration 0.0830
+file 'E:/Smog sceener/marketing/work/clips/live/f00312.jpg'
+duration 0.5000
+file 'E:/Smog sceener/marketing/work/clips/live/f00312.jpg'

@@ -67,6 +67,25 @@ class DehazeParams:
     # Scale strength by the measured haze index so clear scenes are left mostly untouched
     # (DCP over-processes haze-free images, especially sky).
     auto_strength: bool = True
+    # Local-contrast stage after dehazing (CLAHE on lightness + shadow lift in dim scenes). Off by
+    # default here so pure-DCP metrics stay comparable; the pipeline enables it (PipelineOptions).
+    contrast_boost: bool = False
+
+
+def visibility_boost(bgr: np.ndarray, haze_index: float | None, mean_luma: float) -> tuple[np.ndarray, dict]:
+    """Adaptive local contrast (CLAHE, Zuiderveld 1994) on L of CIELAB; colours are kept.
+    Clip limit grows with measured haze; dim scenes get a gamma lift so detail in shadows shows.
+    This is contrast enhancement, not haze physics: it can also amplify noise and compression blocks."""
+    lab = cv2.cvtColor(bgr, cv2.COLOR_BGR2LAB)
+    light = lab[..., 0]
+    clip = float(np.interp(haze_index if haze_index is not None else 30.0, [10, 60], [1.6, 2.6]))
+    gamma = float(np.interp(mean_luma, [0.12, 0.35], [0.7, 1.0]))
+    if gamma < 0.99:
+        lut = (np.linspace(0, 1, 256) ** gamma * 255).astype(np.uint8)
+        light = cv2.LUT(light, lut)
+    tiles = max(4, min(12, round(max(bgr.shape[:2]) / 120)))
+    lab[..., 0] = cv2.createCLAHE(clipLimit=clip, tileGridSize=(tiles, tiles)).apply(light)
+    return cv2.cvtColor(lab, cv2.COLOR_LAB2BGR), {"clahe_clip": round(clip, 2), "gamma": round(gamma, 2)}
 
 
 def auto_strength_factor(haze_index: float | None) -> float:
@@ -129,7 +148,11 @@ class Dehazer:
             gain = min(4.0, floor / mean_out)
             out = cv2.min(cv2.multiply(out, _s3(gain)), _s3(1.0))
         out = cv2.multiply(out, _s3(255.0)).astype(np.uint8)
+        boost = None
+        if p.contrast_boost:
+            out, boost = visibility_boost(out, haze_index, mean_in)
         return out, {
+            "visibility_boost": boost,
             "atmospheric_light": [round(float(v), 4) for v in a[::-1]],  # RGB
             "mean_transmission": round(mean_t, 4),
             "strength": round(omega, 3),

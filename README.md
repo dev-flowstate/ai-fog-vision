@@ -8,6 +8,8 @@ developer testing lab. The Next.js frontend, FastAPI backend and inference engin
 > Never rely on this system as your sole source of driving information. Always maintain a safe speed and following
 > distance and obey road conditions and traffic laws. **This is not a certified ADAS: it never steers or brakes.**
 
+**Live demo (hackathon, temporary tunnel to a laptop backend):** https://9bd14bb136033f.app.lhr.life
+
 ## What actually runs
 
 | Feature | Implementation | Type |
